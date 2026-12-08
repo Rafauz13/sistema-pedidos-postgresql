@@ -33,12 +33,6 @@ O sistema foi criado para realizar o gerenciamento de clientes, produtos, pedido
 - Functions
 - Consultas SQL
 
----
-
-## 📸 Modelo do Banco
-(Coloque aqui a imagem do modelo)
-
----
 
 ## ▶️ Como executar
 1. Criar um banco PostgreSQL
